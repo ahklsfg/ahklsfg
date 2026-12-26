@@ -3,7 +3,7 @@
   <p><strong>Cybersecurity Engineer | Embedded Systems Firmware | AWS Cloud Security</strong></p>
 
   <p>
-    <a href="https://linkedin.com/in/ahmed-khaled-aiu"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="https://linkedin.com/in/ahmed-khaled-aiu"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
 </div>
 
@@ -37,7 +37,7 @@ Analytical **Computer Engineering Undergraduate** at Alamein International Unive
 </div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,ts,react,nodejs,express,mongodb,tailwind,docker,aws,linux,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,ts,react,nodejs,express,mongodb,tailwind,docker,aws,linux,git,github,vscode&perline=8" alt="C, C++, Python, Java, TypeScript, React, Node.js, Express, MongoDB, Tailwind, Docker, AWS, Linux, Git, GitHub, VS Code" />
 </p>
 
 ---
@@ -66,11 +66,3 @@ Analytical **Computer Engineering Undergraduate** at Alamein International Unive
 * **ITI Mahara-Tech**: Cybersecurity For Beginners (35 hrs, 8 courses in collaboration with VMware)
 * **University of Colorado Boulder**: Data Mining Foundations and Practice Specialization (Coursera)
 * **IAENG**: Professional Member (Member No. 584860)
-
----
-
-### 📈 GitHub Metrics & Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahklsfg&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" />
-  <img src="
