@@ -46,6 +46,10 @@ Analytical **Computer Engineering Undergraduate** at Alamein International Unive
 
 | Project | Category | Highlights | Repository / Demo |
 | :--- | :--- | :--- | :--- |
+| **Pure-Python Cryptography** | `Applied Cryptography` | AES-128, SHA-256, HMAC & 2048-bit RSA built from scratch; 167 tests against NIST/RFC vectors | [Code](https://github.com/ahklsfg/pure-python-cryptography) |
+| **WPA2 Handshake Audit Lab** | `Offensive / Wi-Fi Security` | Authorized 4-way handshake capture & offline passphrase audit; stdlib capture-stats and anonymizer tools | [Code](https://github.com/ahklsfg/wpa2-handshake-audit-lab) |
+| **Team Model Locker** | `Cloud Security / AWS` | VPC-isolated EC2 + S3 + EBS, IAM instance roles, Docker Compose, plus an MCP server & AI agent | [Code](https://github.com/ahklsfg/team-model-locker) |
+| **ESXi + DNS Homelab** | `Infrastructure / Virtualization` | Bare-metal ESXi on an isolated network with a BIND9 authoritative DNS and verified FQDN resolution | [Code](https://github.com/ahklsfg/esxi-dns-homelab) |
 | **Autonomous Maze Robot** | `Embedded / Robotics` | Bare-metal AVR C, custom LSRB algorithm, Hardware Timer PWM, 3× Ultrasonic sensors | [Code](https://github.com/ahklsfg/avr-maze-solving-robot) |
 | **4D Hyperchaotic Cipher** | `Applied Cryptography` | Hardware-efficient integer cipher, statistical & NIST security analysis (IEEE Presented) | [Conference](https://ahmed-khaled-portfolio-tau.vercel.app/#research) |
 | **Campus Network Design** | `Enterprise Networks` | 4-building infrastructure, OSPF Area 0 + BGP redistribution, Extended ACLs, VLANs | [Code](https://github.com/ahklsfg/Network_design_project) |
