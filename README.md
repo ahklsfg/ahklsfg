@@ -45,8 +45,8 @@ DEPI capstone by a team of three. **I own the SOAR, detection and forensics code
 
 | Project | What it does |
 | :--- | :--- |
-| **[Cairo Transport Visualizer](https://algo-gules.vercel.app)** | Dijkstra and A* with Haversine (77% fewer settled nodes), and in-browser TensorFlow.js traffic prediction |
 | **[Healthcare Clustering](https://health-care21.streamlit.app)** | K-Means and GMM on a CKD dataset (0.855 purity) with UMAP and t-SNE projections |
+| **[Cairo Pathfinding Visualizer](https://github.com/ahklsfg/cairo-pathfinding-visualizer)** | Spring 2026 team coursework: five shortest-path algorithms in Java and an animated web app, with every result checked on all 600 routes |
 
 </details>
 
