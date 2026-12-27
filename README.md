@@ -17,6 +17,7 @@ Computer Engineering undergraduate (2023–2028) working on cybersecurity and em
 
 | Project | What it does |
 | :--- | :--- |
+| **[CloudShield](https://github.com/ahklsfg/Cloud-Shield01)** | AWS incident-response (SOAR) platform, a DEPI capstone by a team of three. Playbooks designed to contain GuardDuty findings automatically, plus six security gates in CI. I own the SOAR, detection and forensics code |
 | **[Pure-Python Cryptography](https://github.com/ahklsfg/pure-python-cryptography)** | AES-128, SHA-256, HMAC and 2048-bit RSA built from scratch, with 167 tests against NIST/RFC vectors |
 | **[Team Model Locker](https://github.com/ahklsfg/team-model-locker)** | VPC-isolated EC2, S3 and EBS with IAM instance roles and Docker Compose, plus an MCP server and AI agent |
 | **[Autonomous Maze Robot](https://github.com/ahklsfg/avr-maze-solving-robot)** | Bare-metal AVR C with a custom LSRB algorithm, hardware-timer PWM and three ultrasonic sensors |
