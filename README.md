@@ -19,9 +19,9 @@ Computer Engineering undergraduate (2023–2028) focused on cloud security: dete
 | :--- | :--- |
 | **[CloudShield](https://github.com/ahklsfg/Cloud-Shield01)** | AWS incident-response (SOAR) platform, a DEPI capstone by a team of three. Playbooks designed to contain GuardDuty findings automatically, plus six security gates in CI. I own the SOAR, detection and forensics code |
 | **[WPA2 Handshake Audit Lab](https://github.com/ahklsfg/wpa2-handshake-audit-lab)** | Authorized 4-way handshake capture and offline passphrase audit, with capture-stats and anonymizer tools |
-| **[Pure-Python Cryptography](https://github.com/ahklsfg/pure-python-cryptography)** | AES-128, SHA-256, HMAC and 2048-bit RSA built from scratch, with 167 tests against NIST/RFC vectors |
-| **[Team Model Locker](https://github.com/ahklsfg/team-model-locker)** | VPC-isolated EC2, S3 and EBS with IAM instance roles and Docker Compose, plus an MCP server and AI agent |
-| **[Autonomous Maze Robot](https://github.com/ahklsfg/avr-maze-solving-robot)** | Bare-metal AVR C with a custom LSRB algorithm, hardware-timer PWM and three ultrasonic sensors |
+| **[Pure-Python Cryptography](https://github.com/ahklsfg/pure-python-cryptography)** | Team project: AES-128, SHA-256, HMAC and 2048-bit RSA built from scratch, with 167 tests including NIST and RFC vectors |
+| **[Team Model Locker](https://github.com/ahklsfg/team-model-locker)** | Six-person team project: VPC-isolated EC2, S3 and EBS with IAM instance roles and Docker Compose. My areas included the runs data model and API |
+| **[Autonomous Maze Robot](https://github.com/ahklsfg/avr-maze-solving-robot)** | Bare-metal AVR C with LSRB wall-following, hardware-timer PWM and three ultrasonic sensors |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -30,8 +30,8 @@ Computer Engineering undergraduate (2023–2028) focused on cloud security: dete
 | Project | What it does |
 | :--- | :--- |
 | **[ESXi + DNS Homelab](https://github.com/ahklsfg/esxi-dns-homelab)** | Bare-metal ESXi on an isolated network with authoritative BIND9 DNS and verified FQDN resolution |
-| **[Campus Network Design](https://github.com/ahklsfg/Network_design_project)** | Four-building network with OSPF Area 0, BGP redistribution, extended ACLs and VLANs |
-| **[PC Builder Platform](https://github.com/ahklsfg/pc-builder-platform)** ([live](https://pc-pal-wiz.vercel.app)) | Full-stack app with JWT auth, a dynamic compatibility engine and a REST API |
+| **[Campus Network Design](https://github.com/ahklsfg/Network_design_project)** | Four-building network with OSPF Area 0, BGP redistribution, extended ACLs and VLANs (Cisco Packet Tracer) |
+| **[PC Builder Platform](https://github.com/ahklsfg/pc-builder-platform)** ([live](https://pc-pal-wiz.vercel.app)) | Team project: full-stack app with JWT auth, a dynamic compatibility engine and a REST API |
 | **[Cairo Transport Visualizer](https://algo-gules.vercel.app)** | Dijkstra and A* with Haversine (77% fewer settled nodes), and in-browser TensorFlow.js traffic prediction |
 | **[Healthcare Clustering](https://health-care21.streamlit.app)** | K-Means and GMM on a CKD dataset (0.855 purity) with UMAP and t-SNE projections |
 
