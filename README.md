@@ -10,7 +10,7 @@
 
 Computer Engineering undergraduate (2023–2028) focused on cloud security: detection, automated incident response and applied cryptography. Currently a Secure Cloud Computing trainee at the Digital Egypt Pioneers Initiative (DEPI).
 
-- **Research:** presented a 4D hyperchaotic integer cipher for resource-constrained systems at **IEEE ITC-Egypt 2026**
+- **Research:** first author of [Hardware-Efficient 4D Chaos Cipher for Secure Image Transmission in Resource-Constrained Environments](https://ieeexplore.ieee.org/document/11765938), published on IEEE Xplore and presented at **ITC-Egypt 2026**
 - **Competitions:** 2nd place, Alamein Next City AI Hackathon (CityPulse); competitor, RoboRAVE Egypt 2026
 
 ## Featured work
