@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-label="CloudShield response flow: GuardDuty, EventBridge, Step Functions router, fail-closed safety guard, then one of five containment playbooks, then evidence capture">
+<style>.f{stroke-dasharray:10 14;animation:d 1.4s linear infinite}@keyframes d{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<rect x="1" y="1" width="1198" height="498" rx="14" fill="#0b1220" stroke="#223047" stroke-width="2"/><g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="32" y="56" font-size="30" font-weight="700" fill="#f1f5f9">CloudShield: from finding to containment</text>
+<path class="f" d="M292 140H324" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M584 140H616" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M876 140H908" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M1038 190V238" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M1038 238H136" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M1038 238H1064" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M136 238V280" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M368 238V280" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M600 238V280" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M832 238V280" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<path class="f" d="M1064 238V280" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<rect x="32" y="90" width="260" height="100" rx="10" fill="#0f1a2b" stroke="#223047" stroke-width="2"/><text x="162.0" y="134.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">GuardDuty</text><text x="162.0" y="166.0" text-anchor="middle" font-size="21" fill="#a9b8cc">finding</text>
+<rect x="324" y="90" width="260" height="100" rx="10" fill="#0f1a2b" stroke="#223047" stroke-width="2"/><text x="454.0" y="134.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">EventBridge</text><text x="454.0" y="166.0" text-anchor="middle" font-size="21" fill="#a9b8cc">event rule</text>
+<rect x="616" y="90" width="260" height="100" rx="10" fill="#0f1a2b" stroke="#223047" stroke-width="2"/><text x="746.0" y="134.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">Step Functions</text><text x="746.0" y="166.0" text-anchor="middle" font-size="21" fill="#a9b8cc">router</text>
+<rect x="908" y="90" width="260" height="100" rx="10" fill="#0f1a2b" stroke="#fbbf24" stroke-width="2"/><text x="1038.0" y="134.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">Safety guard</text><text x="1038.0" y="166.0" text-anchor="middle" font-size="21" fill="#fcd34d">fail-closed</text>
+<rect x="32" y="280" width="208" height="100" rx="10" fill="#0f1a2b" stroke="#2dd4bf" stroke-width="2"/><text x="136.0" y="324.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">EC2</text><text x="136.0" y="356.0" text-anchor="middle" font-size="21" fill="#5eead4">isolate</text>
+<rect x="264" y="280" width="208" height="100" rx="10" fill="#0f1a2b" stroke="#2dd4bf" stroke-width="2"/><text x="368.0" y="324.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">IAM key</text><text x="368.0" y="356.0" text-anchor="middle" font-size="21" fill="#5eead4">revoke</text>
+<rect x="496" y="280" width="208" height="100" rx="10" fill="#0f1a2b" stroke="#2dd4bf" stroke-width="2"/><text x="600.0" y="324.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">S3</text><text x="600.0" y="356.0" text-anchor="middle" font-size="21" fill="#5eead4">re-block public</text>
+<rect x="728" y="280" width="208" height="100" rx="10" fill="#0f1a2b" stroke="#2dd4bf" stroke-width="2"/><text x="832.0" y="324.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">ECS task</text><text x="832.0" y="356.0" text-anchor="middle" font-size="21" fill="#5eead4">contain</text>
+<rect x="960" y="280" width="208" height="100" rx="10" fill="#0f1a2b" stroke="#2dd4bf" stroke-width="2"/><text x="1064.0" y="324.0" text-anchor="middle" font-size="25" font-weight="600" fill="#f1f5f9">WAF</text><text x="1064.0" y="356.0" text-anchor="middle" font-size="21" fill="#5eead4">block IP</text>
+<text x="32" y="430" font-size="23" fill="#a9b8cc">Forensic evidence is captured after containment. Eradication stays human-approved.</text><text x="32" y="466" font-size="23" fill="#a9b8cc">Dry-run is the default, so nothing changes until an operator turns it off.</text></g></svg>
