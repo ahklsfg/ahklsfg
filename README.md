@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/header.svg" width="100%" alt="Ahmed Khaled. Cybersecurity, embedded systems, AWS cloud. Computer Engineering, Alamein International University" />
+  <img src="assets/header.svg" width="100%" alt="Ahmed Khaled. Cloud security and incident response. Computer Engineering, Alamein International University" />
 </p>
 
 <p align="center">
@@ -18,10 +18,10 @@ Computer Engineering undergraduate (2023–2028) working on cybersecurity and em
 | Project | What it does |
 | :--- | :--- |
 | **[CloudShield](https://github.com/ahklsfg/Cloud-Shield01)** | AWS incident-response (SOAR) platform, a DEPI capstone by a team of three. Playbooks designed to contain GuardDuty findings automatically, plus six security gates in CI. I own the SOAR, detection and forensics code |
+| **[WPA2 Handshake Audit Lab](https://github.com/ahklsfg/wpa2-handshake-audit-lab)** | Authorized 4-way handshake capture and offline passphrase audit, with capture-stats and anonymizer tools |
 | **[Pure-Python Cryptography](https://github.com/ahklsfg/pure-python-cryptography)** | AES-128, SHA-256, HMAC and 2048-bit RSA built from scratch, with 167 tests against NIST/RFC vectors |
 | **[Team Model Locker](https://github.com/ahklsfg/team-model-locker)** | VPC-isolated EC2, S3 and EBS with IAM instance roles and Docker Compose, plus an MCP server and AI agent |
 | **[Autonomous Maze Robot](https://github.com/ahklsfg/avr-maze-solving-robot)** | Bare-metal AVR C with a custom LSRB algorithm, hardware-timer PWM and three ultrasonic sensors |
-| **[WPA2 Handshake Audit Lab](https://github.com/ahklsfg/wpa2-handshake-audit-lab)** | Authorized 4-way handshake capture and offline passphrase audit, with capture-stats and anonymizer tools |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -40,14 +40,14 @@ Computer Engineering undergraduate (2023–2028) working on cybersecurity and em
 ## Skills
 
 <p>
-  <img src="assets/stack.svg" width="100%" alt="C, C++, Python, TypeScript, React, Node.js, MongoDB, Tailwind, Docker, AWS, Linux, Git, Cisco, TensorFlow" />
+  <img src="assets/stack.svg" width="100%" alt="AWS, Terraform, Docker, Linux, Kali Linux, Python, GitHub Actions, Cisco, C, Git" />
 </p>
 
 | Area | Tools and topics |
 | :--- | :--- |
 | **Security** | Malware analysis, reverse engineering, OWASP Top 10, SSDLC, firewalls and ACLs, incident response |
 | **Embedded** | Bare-metal AVR C, ATmega2560, ESP32, timers and PWM, UART/I2C/SPI, robotics |
-| **Cloud and DevOps** | AWS (IAM, VPC, CloudTrail, WAF, Inspector), Docker, Linux (Kali, Ubuntu, RHEL), GitHub Actions |
+| **Cloud and DevOps** | AWS (IAM, VPC, CloudTrail, WAF, Inspector), Terraform, Docker, Linux (Kali, Ubuntu, RHEL), GitHub Actions |
 | **Networking** | OSPF, BGP redistribution, inter-VLAN routing, Cisco Packet Tracer, network hardening |
 | **Software** | C, C++, Java, Python, TypeScript, React, Tailwind CSS, Node.js, Express, MongoDB, REST APIs |
 | **Data and AI** | scikit-learn, TensorFlow.js, AraBERT, Pandas, Streamlit |
