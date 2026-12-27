@@ -8,7 +8,7 @@
   <a href="https://ahmed-khaled-portfolio-tau.vercel.app/#research"><b>Research</b></a>
 </p>
 
-Computer Engineering undergraduate (2023–2028) working on cybersecurity and embedded infrastructure, from low-level cryptographic ciphers to enterprise cloud architecture. Currently a Secure Cloud Computing trainee at the Digital Egypt Pioneers Initiative (DEPI).
+Computer Engineering undergraduate (2023–2028) focused on cloud security: detection, automated incident response and applied cryptography. Currently a Secure Cloud Computing trainee at the Digital Egypt Pioneers Initiative (DEPI).
 
 - **Research:** presented a 4D hyperchaotic integer cipher for resource-constrained systems at **IEEE ITC-Egypt 2026**
 - **Competitions:** 2nd place, Alamein Next City AI Hackathon (CityPulse); competitor, RoboRAVE Egypt 2026
