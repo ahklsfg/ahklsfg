@@ -8,7 +8,7 @@
   <a href="https://ahmed-khaled-portfolio-tau.vercel.app/#research"><b>Research</b></a>
 </p>
 
-Computer Engineering undergraduate (2023–2028) focused on cloud security: detection, automated incident response and applied cryptography. Currently a Secure Cloud Computing trainee at the Digital Egypt Pioneers Initiative (DEPI).
+Computer Engineering undergraduate (2023–2028) focused on cloud security: detection, automated incident response and applied cryptography. Completed the Secure Cloud Computing track at the Digital Egypt Pioneers Initiative (DEPI) in December 2026.
 
 - **Research:** first author of [Hardware-Efficient 4D Chaos Cipher for Secure Image Transmission in Resource-Constrained Environments](https://ieeexplore.ieee.org/document/11765938), published on IEEE Xplore and presented at **ITC-Egypt 2026**
 - **Competitions:** 2nd place, Alamein Next City AI Hackathon (CityPulse); competitor, RoboRAVE Egypt 2026
@@ -29,7 +29,7 @@ Computer Engineering undergraduate (2023–2028) focused on cloud security: dete
 
 | Project | What it does |
 | :--- | :--- |
-| **[ESXi + DNS Homelab](https://github.com/ahklsfg/esxi-dns-homelab)** | Bare-metal ESXi on an isolated network with authoritative BIND9 DNS and verified FQDN resolution |
+| **[ESXi + DNS Homelab](https://github.com/ahklsfg/esxi-dns-homelab)** | ESXi running inside VMware Workstation on an isolated network with authoritative BIND9 DNS and verified FQDN resolution |
 | **[Campus Network Design](https://github.com/ahklsfg/Network_design_project)** | Four-building network with OSPF Area 0, BGP redistribution, extended ACLs and VLANs (Cisco Packet Tracer) |
 | **[PC Builder Platform](https://github.com/ahklsfg/pc-builder-platform)** ([live](https://pc-pal-wiz.vercel.app)) | Team project: full-stack app with JWT auth, a dynamic compatibility engine and a REST API |
 | **[Cairo Transport Visualizer](https://algo-gules.vercel.app)** | Dijkstra and A* with Haversine (77% fewer settled nodes), and in-browser TensorFlow.js traffic prediction |
